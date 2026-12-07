@@ -59,3 +59,7 @@ Kotlin seeds. To take over changes, run in a checkout of workout-warden next to 
 ```
 
 and then here `bun run seeds`, which checks the export and rewrites `seeds.json`.
+
+## License
+
+[MIT](LICENSE)
