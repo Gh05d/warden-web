@@ -18,7 +18,7 @@ const result = await Bun.build({
   splitting: false,
   // Absolute URLs of files copied from public/: keep them as written instead of bundling them.
   // (A plain '/manifest.webmanifest' does not match; the '*' prefix form does.)
-  external: ['*/manifest.webmanifest', '*/apple-touch-icon.png'],
+  external: ['*/manifest.webmanifest', '*/apple-touch-icon.png', '*/favicon.png'],
   define: { __BUILD__: JSON.stringify(stamp) },
 });
 

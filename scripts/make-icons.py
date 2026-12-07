@@ -24,12 +24,13 @@ SHAPES = [
 ]
 
 
-def draw(size: int) -> Image.Image:
+def draw(size: int, margin: float = 0) -> Image.Image:
+    """`margin` (0..20) crops that much of the 100-grid off every side, so the dumbbell fills more of the image."""
     img = Image.new('RGB', (size, size), BG)
     d = ImageDraw.Draw(img)
-    s = size / 100
+    s = size / (100 - 2 * margin)
     for x0, y0, x1, y1 in SHAPES:
-        d.rectangle([round(x0 * s), round(y0 * s), round(x1 * s) - 1, round(y1 * s) - 1], fill=FG)
+        d.rectangle([round((x0 - margin) * s), round((y0 - margin) * s), round((x1 - margin) * s) - 1, round((y1 - margin) * s) - 1], fill=FG)
     return img
 
 
@@ -38,6 +39,9 @@ def main() -> None:
     for name, size in (('icon-192.png', 192), ('icon-512.png', 512), ('apple-touch-icon.png', 180)):
         draw(size).save(OUT / name, optimize=True)
         print(f'{name}: {size} px')
+    # Browser tab icon: no safe zone needed there, so the dumbbell goes almost edge to edge.
+    draw(64, margin=14).save(OUT / 'favicon.png', optimize=True)
+    print('favicon.png: 64 px')
 
 
 if __name__ == '__main__':

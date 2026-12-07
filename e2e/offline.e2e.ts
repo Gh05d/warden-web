@@ -22,6 +22,7 @@ test('manifest stays inside the sub-path', async ({ request }) => {
   expect(manifest.start_url).toBe('.');
   expect(manifest.icons).toHaveLength(3);
   for (const icon of manifest.icons) expect((await request.get(`./${icon.src}`)).ok()).toBe(true);
+  expect((await request.get('./favicon.png')).ok()).toBe(true);
 });
 
 test('no console errors and no blocked requests on a full pass through the tabs', async ({ page }) => {
