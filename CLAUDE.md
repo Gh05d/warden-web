@@ -27,6 +27,9 @@ bun run seeds                       # take over the plans from workout-warden (s
 - Dependencies: runtime only `preact`; dev only `typescript`, `@types/bun`, `@playwright/test`. Exact versions.
 - Every change to the document goes through `store.update()` (`src/store/appStore.ts`), which writes to `localStorage` synchronously before the UI re-renders. Inside an event handler pass an updater function and read results from it; the `doc` from `useStore()` is the last render's.
 - A day's date is the local calendar day as `YYYY-MM-DD`, built from local date parts (`localDay`), never from a UTC timestamp.
+- Import JSON with `with { type: 'json' }`: Playwright loads the test files under Node, which rejects the import otherwise ("No tests found"), while Bun and tsc let it pass.
+- A file from `public/` that `src/index.html` links (manifest, icons, favicon) must be listed under `external` in `scripts/build.ts` (`'*/name'`), otherwise Bun tries to bundle it.
+- Icons and favicon come from `python3 scripts/make-icons.py` (a dumbbell made of rectangles); never edit the PNGs by hand.
 - Colours only via the CSS variables in `src/ui/styles.css`; square corners, 1 px rules, uppercase labels with letter spacing, tabular numbers ("Tactical Logbook", as in the Android app).
 
 ## Structure
@@ -48,3 +51,4 @@ bun run seeds                       # take over the plans from workout-warden (s
 
 There is no iPhone here. Install to the home screen, offline start of the installed app, the numeric keyboard, the share-sheet export, the wake lock and the timer's beep on a real iPhone cannot be tested locally; Playwright WebKit is only an approximation, and its service worker support is unreliable (the offline test runs in Chromium only). Ask the owner to check on a device.
 - Test effort: pure functions thoroughly, one browser test per screen flow.
+- Looking at screens: `bun run serve` in the background plus a throwaway script under `e2e/` (only there does `@playwright/test` resolve) that takes screenshots with `webkit` at 375 × 667; delete it afterwards. In full-page screenshots the dock sits in the middle of the image; that is a capture artefact.
