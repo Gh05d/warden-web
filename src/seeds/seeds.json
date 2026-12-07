@@ -1,0 +1,2492 @@
+{
+ "seedRevision": 3,
+ "exercises": [
+  {
+   "slug": "backward-walking",
+   "name": "Backward Walking",
+   "video": null,
+   "description": "Walk backwards on a treadmill or flat ground, heel-to-toe with full ankle articulation. A foundational ATG drill for tibialis strength and knee health — start with 2–5 minutes uphill if possible."
+  },
+  {
+   "slug": "tibialis-raise",
+   "name": "Tibialis Raise",
+   "video": "https://www.youtube.com/watch?v=kIRvGGD21Zw",
+   "description": "Stand with your back against a wall, feet 6–12 inches out. Keep heels down and pull your toes up toward your shins under control. Trains the tibialis anterior to bulletproof the knees and shins."
+  },
+  {
+   "slug": "straight-leg-calf-raise",
+   "name": "Straight Leg Calf Raise",
+   "video": "https://www.youtube.com/watch?v=2SOQbnSJSbo",
+   "description": "Knees fully extended. Push up onto the balls of your feet to the highest point, then lower under control past flat (off a step if possible). Trains the gastrocnemius through full range."
+  },
+  {
+   "slug": "bent-leg-calf-raise",
+   "name": "Bent Leg Calf Raise",
+   "video": "https://www.youtube.com/watch?v=NIK_hmryfDg",
+   "description": "Seated with knees bent at 90°, weight resting over the knees. Push up onto the balls of your feet and lower below neutral. Isolates the soleus — the deep calf muscle missed by standing raises."
+  },
+  {
+   "slug": "reverse-step-up",
+   "name": "Reverse Step Up",
+   "video": "https://www.youtube.com/watch?v=yuvRE6PsvJw",
+   "description": "Stand on a box facing away from it. Step down backwards under control, lightly touch your heel to the floor, then return up using only the standing leg. Builds eccentric knee strength through deep flexion."
+  },
+  {
+   "slug": "atg-split-squat",
+   "name": "ATG Split Squat",
+   "video": "https://www.youtube.com/watch?v=Gx7i66uftV4",
+   "description": "Long stance with rear leg straight, front foot flat. Lower into the front leg with the knee tracking well past the toes until you hit elbow-to-instep, then drive up. End-range knee and hip mobility under load."
+  },
+  {
+   "slug": "vmo-squat",
+   "name": "VMO Squat",
+   "video": "https://www.youtube.com/watch?v=TnOyAnu5xhE",
+   "description": "Heels elevated on a slant board or plate, feet shoulder-width, torso upright. Descend into a deep squat with knees driving forward over the toes. Targets the VMO (vastus medialis oblique) — the teardrop above the knee."
+  },
+  {
+   "slug": "nordic",
+   "name": "Nordic",
+   "video": "https://www.youtube.com/watch?v=6NCN6kOagfY",
+   "description": "Kneel with your ankles anchored under a bar or partner. Lower your torso forward toward the floor by extending only at the knees, hips locked. Resist the eccentric as long as possible — the king of hamstring builders."
+  },
+  {
+   "slug": "big-toe-stretch",
+   "name": "Big Toe Stretch",
+   "video": "https://www.youtube.com/watch?v=tDVR_m9QpKE",
+   "description": "Sit and grip the big toe with your hand. Gently flex and extend it through its full range, 30–60 seconds per direction. Restores big toe mobility — essential for proper push-off and squat depth."
+  },
+  {
+   "slug": "l-sit-progression",
+   "name": "L-Sit Progression",
+   "video": "https://www.youtube.com/watch?v=IUZJoSP66HI",
+   "description": "Sit between parallel bars or on the floor with palms down. Press into the floor and lift the legs (tucked first, then extended) parallel to the ground. Builds core compression and shoulder strength simultaneously."
+  },
+  {
+   "slug": "couch-stretch",
+   "name": "Couch Stretch",
+   "video": "https://www.youtube.com/watch?v=grrTL9jlrDc",
+   "description": "Place one shin against a wall or couch, foot pointing up, other knee on the floor in front. Square the hips forward and tall through the torso. Hold 1–2 minutes per side. Aggressive hip-flexor and quad opener."
+  },
+  {
+   "slug": "elephant-walk",
+   "name": "Elephant Walk",
+   "video": "https://www.youtube.com/watch?v=qqMi-hJjMBk",
+   "description": "Standing forward fold with hands on the floor. Walk one foot back to lock that knee, alternating left and right with a swinging rhythm. Decompresses the spine and loads the posterior chain dynamically."
+  },
+  {
+   "slug": "pigeon-pushup",
+   "name": "Pigeon Pushup",
+   "video": "https://www.youtube.com/watch?v=qIe4xUIY5Mc",
+   "description": "Kneel and place your forearms on the floor in front of you, elbows wider than shoulders. Lift the chest off the ground by pulling the shoulder blades back and down. Trains thoracic extension — the antidote to desk posture."
+  },
+  {
+   "slug": "resting-squat",
+   "name": "Resting Squat",
+   "video": "https://www.youtube.com/watch?v=TnOyAnu5xhE",
+   "description": "Drop into a deep squat with feet flat, knees tracking over toes, and just rest there. Torso relaxed, weight in the whole foot. Accumulate 5–10 minutes daily to restore hip and ankle mobility."
+  },
+  {
+   "slug": "calf-stretch-slantboard",
+   "name": "Calf Stretch on Slantboard",
+   "video": "https://www.youtube.com/watch?v=mafo7o7OnFo",
+   "description": "Stand on a slant board with toes up, knees fully extended, ribs stacked. Lean forward into the stretch through the calves and Achilles tendons. Hold for time — a non-negotiable for squat-depth ankle mobility."
+  },
+  {
+   "slug": "standing-pancake-pulse",
+   "name": "Standing Pancake Pulse",
+   "video": "https://www.youtube.com/watch?v=EKSyDNx4atY",
+   "description": "Wide stance, fold forward, hands on the floor between the feet. Pulse the hips deeper while keeping the legs straight and the back flat-ish. Opens hip adductors, hamstrings, and inner thigh tissue."
+  },
+  {
+   "slug": "band-pull-apart",
+   "name": "Band Pull-Apart",
+   "video": "https://www.youtube.com/watch?v=stwYTTPXubo",
+   "description": "Hold a light band at chest height, arms extended in front. Pull the band apart by squeezing the shoulder blades together until the band touches your chest. Cheap, high-volume work for scapular retractors and rear delts."
+  },
+  {
+   "slug": "atg-pushup",
+   "name": "ATG Pushup",
+   "video": "https://www.youtube.com/watch?v=stwYTTPXubo",
+   "description": "Pushup variant with elbows tracking forward (not flared), hands slightly narrower than shoulder-width. Lower until the chest touches the floor or your hands, controlling the descent. Builds chest, triceps, and overhead reach."
+  },
+  {
+   "slug": "atg-row",
+   "name": "ATG Row",
+   "video": "https://www.youtube.com/watch?v=J-L3R7vBd8I",
+   "description": "Bodyweight or weighted row with the elbows flaring out wide (high-elbow row). Pull the chest toward the bar or handles, squeezing the upper back. Hits mid-traps, rhomboids, and rear delts that low rows skip."
+  },
+  {
+   "slug": "band-overhead-press",
+   "name": "Band Overhead Press",
+   "video": "https://www.youtube.com/shorts/1-VfJqjYquQ",
+   "description": "Stand on a band with the handles at shoulder height. Press straight overhead to full lockout, keeping the ribs down and core engaged so the spine stays neutral. Builds vertical pressing strength without joint stress."
+  },
+  {
+   "slug": "superman",
+   "name": "Superman",
+   "video": "https://www.youtube.com/shorts/KTWWh3GsyYw",
+   "description": "Lie face down with arms extended forward. Simultaneously lift your hands and feet off the floor by extending through the lower back and glutes. Hold briefly at the top, lower with control. Spinal-erector endurance."
+  },
+  {
+   "slug": "seated-goodmorning",
+   "name": "Seated Goodmorning",
+   "video": "https://www.youtube.com/watch?v=k2gpUHdRXS4",
+   "description": "Sit on a bench with a barbell racked on the upper back. Hinge forward at the hips, keeping the spine neutral, lowering your torso toward the floor. Reverse with the lower back. Heavy duty for spinal erectors and hamstrings."
+  },
+  {
+   "slug": "ql-extension",
+   "name": "QL Extension",
+   "video": "https://www.youtube.com/watch?v=YzomuSc93SM",
+   "description": "Side-lying or standing with a weight in the contralateral hand, lean laterally to load the quadratus lumborum (the deep lower-back muscle on either side of the spine). Builds bulletproof lateral-chain stability."
+  },
+  {
+   "slug": "wall-pullover",
+   "name": "Wall Pullover",
+   "video": "https://www.youtube.com/shorts/jCyWP32shXU",
+   "description": "Lie on the floor with arms straight overhead, hands holding a band or light weight. Extend the arms back to touch the floor behind you, then pull back to the start. Lat length + thoracic mobility in one move."
+  },
+  {
+   "slug": "sled",
+   "name": "Sled",
+   "video": "https://www.youtube.com/watch?v=XJxex3TnTWo",
+   "description": "Push or pull a weighted sled across the floor, leaning into the handles with the knees driving high. Pure concentric work — builds quad and posterior-chain strength with almost no DOMS or recovery cost."
+  },
+  {
+   "slug": "poliquin-step-up",
+   "name": "Poliquin Step Up",
+   "video": "https://www.youtube.com/watch?v=AbjXzX0CVhU",
+   "description": "Stand on a box. Lower the trailing leg under tight control until the toe lightly touches the floor, then drive back up through the standing leg only. Eccentric quad loading with strong VMO bias."
+  },
+  {
+   "slug": "split-squad",
+   "name": "Split Squad",
+   "video": "https://www.youtube.com/watch?v=Gx7i66uftV4",
+   "description": "Lunge stance, feet on parallel tracks. Lower until the back knee almost touches the floor, torso upright, then drive up through the front heel. Single-leg lower-body developer for strength and stability."
+  },
+  {
+   "slug": "hip-flexors",
+   "name": "Hip Flexors",
+   "video": "https://www.youtube.com/watch?v=ltz0SOFKh64",
+   "description": "Half-kneeling position with the hips squared forward. Drive the front of the rear hip toward the floor without losing posture or arching the lower back. Hold or pulse — opens chronically tight hip flexors."
+  },
+  {
+   "slug": "reverse-nordic",
+   "name": "Reverse Nordic",
+   "video": "https://www.youtube.com/watch?v=1a6nfG69c9g",
+   "description": "Kneel upright with hips locked. Lean back as far as you can by extending only at the knees, keeping a straight line from knees to head. Trains the quads through deep knee flexion under long-range eccentric load."
+  },
+  {
+   "slug": "chest-press",
+   "name": "Chest Press",
+   "video": "https://www.youtube.com/watch?v=VmB1G1K7v94",
+   "description": "Lie on a bench with dumbbells or a barbell at chest height. Press straight up to full lockout, then lower under control to touch the chest. Standard horizontal pressing — bread-and-butter upper-body strength."
+  },
+  {
+   "slug": "pullup",
+   "name": "Pullup",
+   "video": "https://www.youtube.com/watch?v=eGo4IYlbE5g",
+   "description": "Hang from a bar with palms facing away, shoulder-width grip. Pull yourself up until your chin clears the bar by squeezing the lats, then lower under full control. The undisputed vertical-pulling king."
+  },
+  {
+   "slug": "shoulder-press",
+   "name": "Shoulder Press",
+   "video": "https://www.youtube.com/watch?v=qEwKCR5JCog",
+   "description": "Standing or seated, press a barbell or dumbbells from shoulder height to overhead lockout. Keep the ribs stacked and glutes engaged if standing. Builds shoulder mass and overhead pressing strength."
+  },
+  {
+   "slug": "external-rotation",
+   "name": "External Rotation",
+   "video": "https://www.youtube.com/watch?v=mbdDt0c9bZY",
+   "description": "Band or cable at elbow height, upper arm pinned to the side, elbow bent 90°. Rotate the forearm outward away from the body, then return slowly. Essential rotator-cuff work for shoulder durability."
+  },
+  {
+   "slug": "neck-flexion",
+   "name": "Neck Flexion",
+   "video": "https://www.youtube.com/watch?v=BCwM-5Wn6Xg",
+   "description": "Lie face up on a bench with the head hanging off, hold a plate on the forehead. Curl the chin toward the chest, then lower with control. Direct neck-strength work — critical for collision-sport athletes."
+  },
+  {
+   "slug": "pullover",
+   "name": "Pullover",
+   "video": "https://www.youtube.com/watch?v=FK4rHfWKEac",
+   "description": "Lie on a bench, hold a single dumbbell with both hands above your chest. Lower it back behind the head with slightly bent arms, then pull back to over the chest. Hits lats, serratus, and thoracic mobility together."
+  },
+  {
+   "slug": "butterfly-stretch",
+   "name": "Butterfly Stretch",
+   "video": "https://www.youtube.com/watch?v=4J7kbCmPScQ",
+   "description": "Sit on the floor, soles of the feet pressed together, knees out wide. Hinge forward from the hips with a flat back to deepen the stretch. Hold for time — hip adductor and groin opener."
+  },
+  {
+   "slug": "jefferson-curl",
+   "name": "Jefferson Curl",
+   "video": "https://www.youtube.com/watch?v=nYS0R4c3qCA",
+   "description": "Stand on a box holding a light dumbbell. Roll down vertebra-by-vertebra into a fully rounded spine, reaching the weight past your feet, then slowly reverse. Loaded spinal flexion — builds back resilience."
+  },
+  {
+   "slug": "couch-stretch-lounge",
+   "name": "Couch Stretch Lounge",
+   "video": "https://www.youtube.com/watch?v=grrTL9jlrDc",
+   "description": "Variant of the couch stretch — kneel with the rear shin pressed against a couch or wall, then lean back to lounge against the seat. Hip flexor + quad opener with passive load. Hold 1–2 min per side."
+  },
+  {
+   "slug": "squat-jump",
+   "name": "Squat Jump",
+   "video": null,
+   "description": "On firm ground: dip into a quarter squat and explode straight up for maximum height, landing soft with knees bent. Reset fully between reps — quality over fatigue. Lower-body power drives higher-scoring surf turns; do it on a hard surface since sand blunts the reactive stimulus."
+  },
+  {
+   "slug": "pogo-hops",
+   "name": "Pogo Hops",
+   "video": null,
+   "description": "Stiff-ankle bounces in place: stay tall, keep the knees nearly straight, and rebound off the balls of the feet with minimal ground contact. Trains the calf/Achilles stretch-shortening cycle that sand under-loads. Do them on a firm surface."
+  },
+  {
+   "slug": "glute-bridge-single-leg",
+   "name": "Single-Leg Glute Bridge",
+   "video": null,
+   "description": "Lie on your back, one foot flat, the other leg extended. Drive through the planted heel to lift the hips until knee-hip-shoulder line up, squeezing the glute at the top. Keep the pelvis level — no dropping to the free side. Builds the glutes that protect the lower back."
+  },
+  {
+   "slug": "bird-dog",
+   "name": "Bird-Dog",
+   "video": null,
+   "description": "On hands and knees, brace the abs and extend the opposite arm and leg to a straight line without letting the lower back sag or the hips rotate. Hold briefly, return under control, alternate sides. Neutral-spine anti-rotation endurance for the low back."
+  },
+  {
+   "slug": "side-plank",
+   "name": "Side Plank",
+   "video": null,
+   "description": "Lie on your side, forearm under the shoulder, and lift the hips into a straight line from head to feet (drop to the bottom knee to regress). Brace the whole trunk and breathe. Loads the lateral chain and QL with minimal spinal compression."
+  },
+  {
+   "slug": "mcgill-curlup",
+   "name": "McGill Curl-Up",
+   "video": null,
+   "description": "Lie on your back, one knee bent, hands under the lumbar curve to keep it neutral. Lift only the head and shoulders a few centimetres — no spinal flexion, chin tucked. Trains the abdominal brace without rounding the spine."
+  },
+  {
+   "slug": "dead-bug",
+   "name": "Dead Bug",
+   "video": null,
+   "description": "On your back, arms up and knees over hips. Press the lower back gently into the floor, then lower the opposite arm and leg toward the ground without letting the ribs flare or the back arch. Anti-extension core control for a stable lumbar spine."
+  },
+  {
+   "slug": "pallof-press",
+   "name": "Pallof Press",
+   "video": null,
+   "description": "Anchor a band at chest height and stand side-on. Hold the handle at the sternum and press it straight out, resisting the pull that wants to twist you. The point is to NOT rotate — anti-rotation strength that transfers to board control."
+  },
+  {
+   "slug": "band-rotation",
+   "name": "Band Rotation",
+   "video": null,
+   "description": "Anchor a band at chest height, stand side-on, arms extended. Rotate through the torso and hips — not just the arms — pulling the band across the body, then return under control. Rotational power for driving turns."
+  },
+  {
+   "slug": "single-leg-rdl",
+   "name": "Single-Leg RDL",
+   "video": null,
+   "description": "Stand on one leg, knee softly bent. Hinge at the hip — push the hips straight back and let the free leg extend behind you as a counterweight — until you feel a strong stretch in the standing hamstring, then drive the hip forward to stand tall. Keep the back flat and the hips level; do not round or twist. Loop a band under the standing foot to add load."
+  },
+  {
+   "slug": "cross-body-shoulder-stretch",
+   "name": "Cross-Body Shoulder Stretch",
+   "video": null,
+   "description": "Bring one arm straight across the chest and use the other to gently draw it closer, feeling the stretch in the back of the shoulder. Hold 30 s per side. Lengthens the internal rotators and posterior capsule that paddling chronically tightens."
+  },
+  {
+   "slug": "dip",
+   "name": "Dip",
+   "video": "https://www.youtube.com/watch?v=2z8JmcrW-As",
+   "description": "Support yourself on parallel bars with straight arms, shoulders pressed down. Lower under control until the shoulders are just below the elbows, then press back to lockout. A slight forward lean loads the chest, an upright torso the triceps."
+  },
+  {
+   "slug": "romanian-deadlift",
+   "name": "Romanian Deadlift",
+   "video": "https://www.youtube.com/watch?v=7j-2w4-P14I",
+   "description": "Stand tall with the barbell at the hips, knees softly bent. Push the hips straight back and slide the bar down the thighs to mid-shin with a flat back, until the hamstrings are fully stretched, then drive the hips forward to stand. A hinge, not a squat."
+  },
+  {
+   "slug": "barbell-row",
+   "name": "Barbell Row",
+   "video": "https://www.youtube.com/watch?v=bm0_q9bR_HA",
+   "description": "Hinge forward with a flat back until the torso is near parallel to the floor, barbell hanging at arm's length. Pull the bar to the lower ribs, squeeze the shoulder blades together, lower under control. Horizontal pulling for lats and upper back; the held hinge trains the lower back isometrically."
+  },
+  {
+   "slug": "trap-3-raise",
+   "name": "Trap-3 Raise",
+   "video": "https://www.youtube.com/watch?v=AlixeUG_bIU",
+   "description": "Lean forward with one hand on a bench, the other arm hanging with a light dumbbell, thumb up. Raise the arm in a Y — about 30° out from the head — until it is in line with the torso, pause, lower slowly. Trains the lower trapezius that keeps the shoulder blade stable overhead."
+  },
+  {
+   "slug": "dead-hang",
+   "name": "Dead Hang",
+   "video": "https://www.youtube.com/watch?v=0HBhuaD_S7M",
+   "description": "Hang from a pull-up bar with straight arms and a full grip, feet off the floor. Let the shoulders rise toward the ears and the spine lengthen; breathe calmly. Decompresses the spine, opens the shoulders and builds grip."
+  }
+ ],
+ "plans": [
+  {
+   "slug": "surf",
+   "name": "Surf",
+   "description": "5-day strength + mobility companion for surfing",
+   "sessionTemplates": [
+    {
+     "slug": "surf-lower-mon-fri",
+     "name": "Lower Body",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 600,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 10 Mins"
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 25,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "straight-leg-calf-raise",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "bent-leg-calf-raise",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "reverse-step-up",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 5,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-split-squat",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 5,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "vmo-squat",
+       "orderIndex": 7,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "big-toe-stretch",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "l-sit-progression",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 20,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side"
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 11,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "pigeon-pushup",
+       "orderIndex": 12,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "resting-squat",
+       "orderIndex": 13,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "surf-lower-wed",
+     "name": "Lower Body (Nordic)",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 600,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 10 Mins"
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 25,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "straight-leg-calf-raise",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "bent-leg-calf-raise",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "reverse-step-up",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 5,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-split-squat",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 5,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "nordic",
+       "orderIndex": 7,
+       "prescribedSets": 2,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "big-toe-stretch",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "l-sit-progression",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 20,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side"
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 11,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "pigeon-pushup",
+       "orderIndex": 12,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "resting-squat",
+       "orderIndex": 13,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "surf-upper-tue",
+     "name": "Upper Body + Stretching",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 600,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 10 Mins"
+      },
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-pushup",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-row",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "band-overhead-press",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "superman",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "seated-goodmorning",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "ql-extension",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "wall-pullover",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "calf-stretch-slantboard",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side on Slantboard"
+      },
+      {
+       "exerciseSlug": "standing-pancake-pulse",
+       "orderIndex": 11,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 12,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "surf-upper-thu",
+     "name": "Upper Body + Stretching",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 600,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 10 Mins"
+      },
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-row",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-pushup",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "band-overhead-press",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "superman",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "seated-goodmorning",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "ql-extension",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "wall-pullover",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "calf-stretch-slantboard",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side on Slantboard"
+      },
+      {
+       "exerciseSlug": "standing-pancake-pulse",
+       "orderIndex": 11,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 12,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 3,
+       "circuitRounds": 2,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "dayIndex": 1,
+     "sessionTemplateSlug": "surf-lower-mon-fri",
+     "weekdayLabel": "Mon"
+    },
+    {
+     "dayIndex": 2,
+     "sessionTemplateSlug": "surf-upper-tue",
+     "weekdayLabel": "Tue"
+    },
+    {
+     "dayIndex": 3,
+     "sessionTemplateSlug": "surf-lower-wed",
+     "weekdayLabel": "Wed"
+    },
+    {
+     "dayIndex": 4,
+     "sessionTemplateSlug": "surf-upper-thu",
+     "weekdayLabel": "Thu"
+    },
+    {
+     "dayIndex": 5,
+     "sessionTemplateSlug": "surf-lower-mon-fri",
+     "weekdayLabel": "Fri"
+    }
+   ]
+  },
+  {
+   "slug": "surf-2",
+   "name": "Surf 2.0",
+   "description": "Research-driven 5-day surf plan — power, shoulder balance, low-back/hip prevention",
+   "sessionTemplates": [
+    {
+     "slug": "surf2-power-mon",
+     "name": "Power + Posterior",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 300,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 5 Mins"
+      },
+      {
+       "exerciseSlug": "squat-jump",
+       "orderIndex": 2,
+       "prescribedSets": 4,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Firm ground — max height, soft landing, full reset between reps"
+      },
+      {
+       "exerciseSlug": "pogo-hops",
+       "orderIndex": 3,
+       "prescribedSets": 2,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Stay tall, knees almost straight. Bounce off the balls of the feet with minimal ground contact — ankles do the work, not the knees."
+      },
+      {
+       "exerciseSlug": "atg-split-squat",
+       "orderIndex": 4,
+       "prescribedSets": 3,
+       "prescribedReps": 6,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Long stance, rear leg straight, front foot flat. Knee travels past the toes. Neutral pelvis — do NOT arch the lower back."
+      },
+      {
+       "exerciseSlug": "glute-bridge-single-leg",
+       "orderIndex": 5,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Drive through the planted heel until knee, hip and shoulder line up. Keep the pelvis level — do not let the free hip drop."
+      },
+      {
+       "exerciseSlug": "bird-dog",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": "Hands and knees. Extend opposite arm and leg to a straight line, slowly. Do not let the lower back sag or the hips rotate."
+      },
+      {
+       "exerciseSlug": "side-plank",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": "Forearm under the shoulder, straight line head to feet, hips lifted. Drop to the bottom knee if the hips sag. Keep breathing."
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 8,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "surf2-push-tue",
+     "name": "Push + Shoulder",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 1,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-pushup",
+       "orderIndex": 2,
+       "prescribedSets": 4,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Pop-up strength — control the descent"
+      },
+      {
+       "exerciseSlug": "atg-row",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "band-overhead-press",
+       "orderIndex": 4,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "external-rotation",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "pigeon-pushup",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "cross-body-shoulder-stretch",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "Arm straight across the chest, other hand draws it closer. Keep the shoulder DOWN — no shrugging. Gentle, not painful."
+      },
+      {
+       "exerciseSlug": "pallof-press",
+       "orderIndex": 8,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Band anchored at chest height, stand side-on. Press the handle straight out and resist the twist — the point is to NOT rotate."
+      }
+     ]
+    },
+    {
+     "slug": "surf2-rotation-wed",
+     "name": "Rotation + Mobility",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "band-rotation",
+       "orderIndex": 1,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Band anchored at chest height, stand side-on. Rotate through torso AND hips, not just the arms. Control the way back."
+      },
+      {
+       "exerciseSlug": "dead-bug",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Press the lower back gently into the floor and keep it there. Lower opposite arm and leg only as far as you can without the ribs flaring."
+      },
+      {
+       "exerciseSlug": "jefferson-curl",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Light load — roll down slowly, vertebra by vertebra"
+      },
+      {
+       "exerciseSlug": "resting-squat",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "standing-pancake-pulse",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "big-toe-stretch",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "surf2-strength-thu",
+     "name": "Strength + Calves",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 300,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 5 Mins"
+      },
+      {
+       "exerciseSlug": "reverse-step-up",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 6,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "single-leg-rdl",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Hips straight back, back flat, hips level — no rounding or twisting"
+      },
+      {
+       "exerciseSlug": "reverse-nordic",
+       "orderIndex": 4,
+       "prescribedSets": 2,
+       "prescribedReps": 6,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Lean back slowly — ribs down, do NOT arch the lower back"
+      },
+      {
+       "exerciseSlug": "straight-leg-calf-raise",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "bent-leg-calf-raise",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 25,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "mcgill-curlup",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": "One knee bent, hands under the lower back to keep its natural curve. Lift only head and shoulders a few cm — do NOT round or flatten the spine."
+      },
+      {
+       "exerciseSlug": "ql-extension",
+       "orderIndex": 9,
+       "prescribedSets": 1,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "hip-flexors",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "surf2-pull-fri",
+     "name": "Pull + Posterior",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 1,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "atg-row",
+       "orderIndex": 2,
+       "prescribedSets": 4,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "external-rotation",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "superman",
+       "orderIndex": 4,
+       "prescribedSets": 3,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "glute-bridge-single-leg",
+       "orderIndex": 5,
+       "prescribedSets": 3,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Drive through the planted heel until knee, hip and shoulder line up. Keep the pelvis level — do not let the free hip drop."
+      },
+      {
+       "exerciseSlug": "side-plank",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": "Forearm under the shoulder, straight line head to feet, hips lifted. Drop to the bottom knee if the hips sag. Keep breathing."
+      },
+      {
+       "exerciseSlug": "wall-pullover",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "dayIndex": 1,
+     "sessionTemplateSlug": "surf2-power-mon",
+     "weekdayLabel": "Mon"
+    },
+    {
+     "dayIndex": 2,
+     "sessionTemplateSlug": "surf2-push-tue",
+     "weekdayLabel": "Tue"
+    },
+    {
+     "dayIndex": 3,
+     "sessionTemplateSlug": "surf2-rotation-wed",
+     "weekdayLabel": "Wed"
+    },
+    {
+     "dayIndex": 4,
+     "sessionTemplateSlug": "surf2-strength-thu",
+     "weekdayLabel": "Thu"
+    },
+    {
+     "dayIndex": 5,
+     "sessionTemplateSlug": "surf2-pull-fri",
+     "weekdayLabel": "Fri"
+    }
+   ]
+  },
+  {
+   "slug": "strength",
+   "name": "Strength",
+   "description": "5-day classic A/B split — legs / upper / mobility (from v1, A-week only)",
+   "sessionTemplates": [
+    {
+     "slug": "strength-reverse-step-up-leg-day",
+     "name": "Reverse Step Up Leg Day",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "sled",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 300,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "poliquin-step-up",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "split-squad",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "seated-goodmorning",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "strength-chest-pressing-upper-body-day",
+     "name": "Chest Pressing Upper Body Day",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "chest-press",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "per hand"
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "pullup",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "straight-leg-calf-raise",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "strength-mobility-day",
+     "name": "Mobility Day",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "pigeon-pushup",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "butterfly-stretch",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "jefferson-curl",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch-lounge",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "pullover",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "strength-split-squat-leg-day",
+     "name": "Split Squat Leg Day",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "sled",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 300,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "split-squad",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "nordic",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 5,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "hip-flexors",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "reverse-nordic",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      }
+     ]
+    },
+    {
+     "slug": "strength-shoulder-pressing-upper-body-day",
+     "name": "Shoulder Pressing Upper Body Day",
+     "equipment": [],
+     "exercises": [
+      {
+       "exerciseSlug": "shoulder-press",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "external-rotation",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "bent-leg-calf-raise",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "neck-flexion",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "dayIndex": 1,
+     "sessionTemplateSlug": "strength-reverse-step-up-leg-day",
+     "weekdayLabel": "Mon"
+    },
+    {
+     "dayIndex": 2,
+     "sessionTemplateSlug": "strength-chest-pressing-upper-body-day",
+     "weekdayLabel": "Tue"
+    },
+    {
+     "dayIndex": 3,
+     "sessionTemplateSlug": "strength-mobility-day",
+     "weekdayLabel": "Wed"
+    },
+    {
+     "dayIndex": 4,
+     "sessionTemplateSlug": "strength-split-squat-leg-day",
+     "weekdayLabel": "Thu"
+    },
+    {
+     "dayIndex": 5,
+     "sessionTemplateSlug": "strength-shoulder-pressing-upper-body-day",
+     "weekdayLabel": "Fri"
+    }
+   ]
+  },
+  {
+   "slug": "foundation",
+   "name": "Foundation",
+   "description": "5-day off-season plan — fit, injury-free, mobile. Dip bars, bench, light barbell, bands",
+   "sessionTemplates": [
+    {
+     "slug": "foundation-knees-mon",
+     "name": "Knees + Ankles",
+     "equipment": [
+      "Low step",
+      "8 kg dumbbell",
+      "Bench",
+      "Barbell + plates"
+     ],
+     "exercises": [
+      {
+       "exerciseSlug": "backward-walking",
+       "orderIndex": 1,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 300,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Walk backwards for 5 Mins"
+      },
+      {
+       "exerciseSlug": "atg-split-squat",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Hold the 8 kg dumbbell at the chest once bodyweight is clean. Front foot on a plate if the heel lifts. Neutral pelvis — do NOT arch the lower back."
+      },
+      {
+       "exerciseSlug": "reverse-step-up",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Low step, not the bench. Slow on the way down, heel only kisses the floor."
+      },
+      {
+       "exerciseSlug": "reverse-nordic",
+       "orderIndex": 4,
+       "prescribedSets": 2,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Lean back slowly — ribs down, do NOT arch the lower back"
+      },
+      {
+       "exerciseSlug": "straight-leg-calf-raise",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "bent-leg-calf-raise",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "Seated on the bench, barbell across the knees"
+      },
+      {
+       "exerciseSlug": "tibialis-raise",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "couch-stretch",
+       "orderIndex": 8,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "foundation-push-tue",
+     "name": "Push + Shoulder",
+     "equipment": [
+      "Band",
+      "Dip bars",
+      "Bench",
+      "Barbell + plates"
+     ],
+     "exercises": [
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 1,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "dip",
+       "orderIndex": 2,
+       "prescribedSets": 4,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Shoulders down and back, slight forward lean. Only as deep as the shoulders stay pain-free; 3 s on the way down."
+      },
+      {
+       "exerciseSlug": "chest-press",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Barbell with all plates. 3 s down, pause on the chest — the tempo is the load."
+      },
+      {
+       "exerciseSlug": "shoulder-press",
+       "orderIndex": 4,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Barbell, standing. Ribs down, glutes tight, finish with the arms next to the ears."
+      },
+      {
+       "exerciseSlug": "external-rotation",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "Band, or side-lying with a 2–3 kg dumbbell"
+      },
+      {
+       "exerciseSlug": "pigeon-pushup",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "cross-body-shoulder-stretch",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "Arm straight across the chest, other hand draws it closer. Keep the shoulder DOWN — no shrugging. Gentle, not painful."
+      }
+     ]
+    },
+    {
+     "slug": "foundation-mobility-wed",
+     "name": "Mobility + Core",
+     "equipment": [
+      "8 kg dumbbell",
+      "Bench",
+      "Band",
+      "Dip bars"
+     ],
+     "exercises": [
+      {
+       "exerciseSlug": "jefferson-curl",
+       "orderIndex": 1,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "8 kg dumbbell, standing on the bench — roll down slowly, vertebra by vertebra"
+      },
+      {
+       "exerciseSlug": "resting-squat",
+       "orderIndex": 2,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "standing-pancake-pulse",
+       "orderIndex": 3,
+       "prescribedSets": 1,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "butterfly-stretch",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "dead-bug",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 3,
+       "hint": "Press the lower back gently into the floor and keep it there. Lower opposite arm and leg only as far as you can without the ribs flaring."
+      },
+      {
+       "exerciseSlug": "side-plank",
+       "orderIndex": 6,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 3,
+       "hint": "Forearm under the shoulder, straight line head to feet, hips lifted. Drop to the bottom knee if the hips sag. Keep breathing."
+      },
+      {
+       "exerciseSlug": "pallof-press",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 2,
+       "circuitRounds": 3,
+       "hint": "Band anchored at chest height, stand side-on. Press the handle straight out and resist the twist — the point is to NOT rotate."
+      },
+      {
+       "exerciseSlug": "band-rotation",
+       "orderIndex": 8,
+       "prescribedSets": 2,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Band anchored at chest height, stand side-on. Rotate through torso AND hips, not just the arms. Control the way back."
+      },
+      {
+       "exerciseSlug": "l-sit-progression",
+       "orderIndex": 9,
+       "prescribedSets": 3,
+       "prescribedReps": null,
+       "prescribedSeconds": 15,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "On the dip bars. Knees tucked first; shoulders pressed down, away from the ears."
+      },
+      {
+       "exerciseSlug": "couch-stretch-lounge",
+       "orderIndex": 10,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "foundation-hinge-thu",
+     "name": "Hinge + Hips",
+     "equipment": [
+      "Barbell + plates",
+      "8 kg dumbbell",
+      "Bench"
+     ],
+     "exercises": [
+      {
+       "exerciseSlug": "romanian-deadlift",
+       "orderIndex": 1,
+       "prescribedSets": 3,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Barbell with all plates. Hips straight back, back flat, bar close to the legs; 3 s down."
+      },
+      {
+       "exerciseSlug": "single-leg-rdl",
+       "orderIndex": 2,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "8 kg dumbbell in the hand opposite the standing leg. Hips level — no rounding or twisting."
+      },
+      {
+       "exerciseSlug": "glute-bridge-single-leg",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Shoulders on the bench (hip thrust). Drive through the planted heel, keep the pelvis level."
+      },
+      {
+       "exerciseSlug": "mcgill-curlup",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": "One knee bent, hands under the lower back to keep its natural curve. Lift only head and shoulders a few cm — do NOT round or flatten the spine."
+      },
+      {
+       "exerciseSlug": "bird-dog",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 2,
+       "hint": "Hands and knees. Extend opposite arm and leg to a straight line, slowly. Do not let the lower back sag or the hips rotate."
+      },
+      {
+       "exerciseSlug": "elephant-walk",
+       "orderIndex": 6,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "hip-flexors",
+       "orderIndex": 7,
+       "prescribedSets": 1,
+       "prescribedReps": null,
+       "prescribedSeconds": 60,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "1 Min Per Side"
+      }
+     ]
+    },
+    {
+     "slug": "foundation-pull-fri",
+     "name": "Pull + Hang",
+     "equipment": [
+      "Band",
+      "Barbell + plates",
+      "Bench",
+      "8 kg dumbbell",
+      "Mini dumbbell",
+      "Pull-up bar"
+     ],
+     "exercises": [
+      {
+       "exerciseSlug": "band-pull-apart",
+       "orderIndex": 1,
+       "prescribedSets": 2,
+       "prescribedReps": 20,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "barbell-row",
+       "orderIndex": 2,
+       "prescribedSets": 4,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Barbell with all plates. Torso near parallel, back flat; pull to the lower ribs and pause 1 s at the top."
+      },
+      {
+       "exerciseSlug": "pullover",
+       "orderIndex": 3,
+       "prescribedSets": 3,
+       "prescribedReps": 12,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "8 kg dumbbell, lying on the bench. Ribs down, reach long behind the head."
+      },
+      {
+       "exerciseSlug": "trap-3-raise",
+       "orderIndex": 4,
+       "prescribedSets": 1,
+       "prescribedReps": 10,
+       "prescribedSeconds": null,
+       "perSide": true,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": "1–3 kg dumbbell. Light and strict beats heavy."
+      },
+      {
+       "exerciseSlug": "superman",
+       "orderIndex": 5,
+       "prescribedSets": 1,
+       "prescribedReps": 15,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": 1,
+       "circuitRounds": 3,
+       "hint": null
+      },
+      {
+       "exerciseSlug": "dead-hang",
+       "orderIndex": 6,
+       "prescribedSets": 2,
+       "prescribedReps": null,
+       "prescribedSeconds": 30,
+       "perSide": false,
+       "asMaximum": false,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "At the pull-up bar. Let the shoulders open, breathe."
+      },
+      {
+       "exerciseSlug": "pullup",
+       "orderIndex": 7,
+       "prescribedSets": 3,
+       "prescribedReps": 8,
+       "prescribedSeconds": null,
+       "perSide": false,
+       "asMaximum": true,
+       "circuitIndex": null,
+       "circuitRounds": null,
+       "hint": "Last, at the pull-up bar. Stop one rep before form breaks; lower for 3 s."
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "dayIndex": 1,
+     "sessionTemplateSlug": "foundation-knees-mon",
+     "weekdayLabel": "Mon"
+    },
+    {
+     "dayIndex": 2,
+     "sessionTemplateSlug": "foundation-push-tue",
+     "weekdayLabel": "Tue"
+    },
+    {
+     "dayIndex": 3,
+     "sessionTemplateSlug": "foundation-mobility-wed",
+     "weekdayLabel": "Wed"
+    },
+    {
+     "dayIndex": 4,
+     "sessionTemplateSlug": "foundation-hinge-thu",
+     "weekdayLabel": "Thu"
+    },
+    {
+     "dayIndex": 5,
+     "sessionTemplateSlug": "foundation-pull-fri",
+     "weekdayLabel": "Fri"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "slug": "surf",
+   "name": "Surfing"
+  },
+  {
+   "slug": "altinha",
+   "name": "Altinha"
+  },
+  {
+   "slug": "run",
+   "name": "Running"
+  },
+  {
+   "slug": "climb",
+   "name": "Climbing"
+  }
+ ]
+}
